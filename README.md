@@ -87,7 +87,7 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
 ---
 
 <div align="center">
-  <img src="./assets/aurora-scenery.jpg?v=1" alt="Winter Aurora Night Scenery" width="100%" />
+  <img src="./assets/aurora-scenery.svg?v=2" alt="Animated Winter Aurora Night Scenery" width="100%" />
   <br /><br />
   <img src="./assets/activity-wave.svg?v=3" alt="Contribution Activity & Footer Wave" width="100%" />
 </div>
