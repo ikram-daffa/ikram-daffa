@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 52" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#061224"/>
+      <stop offset="60%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#060c1a"/>
+    </linearGradient>
+    <linearGradient id="pAcc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="48" rx="12" fill="url(#pBg)" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="2" y="2" width="6" height="48" rx="3" fill="url(#pAcc)"/>
+  <rect x="24" y="13" width="42" height="26" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="45" y="30" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="800" fill="#38bdf8">05</text>
+  <text x="82" y="31" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800" letter-spacing="1.4" fill="#f8fafc">COLLABORATION LINK</text>
+  <text x="1172" y="30" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#64748b">Open for Projects &amp; Engineering</text>
+</svg>
