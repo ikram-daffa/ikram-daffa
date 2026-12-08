@@ -1,183 +1,93 @@
-<!--
-  IKRAM DAFFA — DARK AURORA WINTER PROFILE
-  Structured 2-column layout with self-contained animated SVGs.
--->
+<div align="center">
 
-<img src="./assets/hero-banner.svg?v=5" width="100%" alt="Ikram Daffa — Full-Stack Web Developer" />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle" align="center">
-
-<img src="./assets/intro-card.svg?v=2" width="100%" alt="Ikram Daffa — Full-Stack Web Developer" />
-
-</td>
-<td width="38%" valign="middle" align="center">
-
-<img src="https://komarev.com/ghpvc/?username=ikram-daffa&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile Views" />
+<!-- ANIMATED HERO BANNER -->
+<img src="./assets/hero-banner.svg?v=3" alt="Ikram Daffa — Full-Stack Web Developer" width="100%" />
 
 <br />
 
-<img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20WEB-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Focus Full-Stack Web" />
+<!-- ANIMATED TYPING SUBTITLE -->
+<a href="https://github.com/ikram-daffa">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Full-Stack+Web+Developer+%26+UI%2FUX+Builder;QRIS+Payment%2C+PPOB+%26+E-Wallet+Integration+Specialist;Shipping+Fast%2C+Scalable+Apps+with+React%2C+Next.js+%26+Node.js" alt="Typing SVG" />
+</a>
 
 <br />
 
-<img src="https://img.shields.io/badge/SPECIALTY-QRIS%20%26%20PPOB-8b5cf6?style=for-the-badge&logo=stripe&logoColor=white" alt="Specialty QRIS & PPOB" />
+<!-- QUICK BADGES -->
+<p>
+  <a href="https://github.com/ikram-daffa?tab=repositories">
+    <img src="https://img.shields.io/badge/Focus-Full--Stack%20Web%20Apps-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Focus" />
+  </a>
+  <a href="mailto:eldafdra@gmail.com">
+    <img src="https://img.shields.io/badge/Email-eldafdra%40gmail.com-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Indonesia%20-10b981?style=for-the-badge" alt="Indonesia" />
+  <img src="https://komarev.com/ghpvc/?username=ikram-daffa&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+</p>
 
-</td>
-</tr>
+</div>
+
+---
+
+## Tentang Saya (`About Me`)
+
+Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus membangun aplikasi web modern, cepat, dan siap produksi (*production-ready*). Saya menyukai perpaduan antara **desain antarmuka yang rapi & interaktif** dengan **arsitektur backend yang tangguh**.
+
+- **Fokus Utama:** Web App Modern, Sistem Pembayaran **QRIS & PPOB**, *Multi-Page Ordering Platform*, serta *Admin Dashboard* real-time.
+- **Arsitektur Andalan:** **React 19**, **Next.js 15**, **TypeScript**, **Node.js / Express**, **PostgreSQL (Neon)**, **Prisma**, & **Upstash Redis**.
+- **Deployment & Cloud:** Terbiasa membangun aplikasi dengan arsitektur *serverless* & *hybrid database* di ekosistem **Vercel**.
+- **Kontak & Kolaborasi:** Hubungi saya melalui [**eldafdra@gmail.com**](mailto:eldafdra@gmail.com).
+
+---
+
+## Tech Arsenal & Spesialisasi
+
+<div align="center">
+  <img src="./assets/tech-arsenal.svg?v=3" alt="Tech Arsenal" width="100%" />
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css,nodejs,express,postgres,prisma,redis,sqlite,vercel,git,github,vscode&perline=9&theme=dark" alt="Tech Stack Icons" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/snow-aurora.svg?v=4" alt="Winter Night Snowfall & Aurora" width="100%" />
+</div>
+
+---
+
+## Proyek Unggulan (`Featured Projects`)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ikram-daffa/kebab-simpang">KEBAB SIMPANG — Online Ordering &amp; Admin</a></h3>
+      <p>
+        <a href="https://kebab-simpang.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-kebab--simpang.vercel.app-f59e0b?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/ikram-daffa/kebab-simpang"><img src="https://img.shields.io/badge/Repo-Source%20Code-0ea5e9?style=flat-square&logo=github" alt="Repo" /></a>
+      </p>
+      <p>Aplikasi pemesanan kuliner <b>multi-page (12 halaman)</b> lengkap dengan keranjang belanja persisten, <b>QRIS kode unik 3 digit</b>, pelacakan pesanan <i>real-time</i> 4 tahap, dan panel Admin KPI &amp; laporan penjualan CSV.</p>
+      <p>
+        <code>Node.js</code> <code>Express 5</code> <code>Neon PostgreSQL</code> <code>SQLite</code> <code>QRIS</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ikram-daffa/bengkellas">WELDPRO — Bengkel Las &amp; Fabrikasi</a></h3>
+      <p>
+        <a href="https://bengkellas.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-bengkellas.vercel.app-f97316?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/ikram-daffa/bengkellas"><img src="https://img.shields.io/badge/Repo-Source%20Code-0ea5e9?style=flat-square&logo=github" alt="Repo" /></a>
+      </p>
+      <p>Website <i>company profile</i> &amp; katalog portofolio modern untuk jasa bengkel las listrik dan fabrikasi besi profesional dengan tampilan industrial gelap yang tegas, galeri proyek dinamis, dan integrasi kontak cepat.</p>
+      <p>
+        <code>HTML5</code> <code>Tailwind CSS</code> <code>JavaScript</code> <code>Responsive UI</code>
+      </p>
+    </td>
+  </tr>
 </table>
 
-<img src="./assets/divider.svg?v=1" width="100%" alt="" />
+---
 
-<img src="./assets/plate-profile.svg?v=1" width="100%" alt="01 Developer Profile" />
-
-<table width="100%">
-<tr>
-<td width="38%" valign="middle" align="center">
-
-<img src="./assets/profile-portrait.svg?v=1" width="100%" alt="Ikram Daffa Profile Card" />
-
-</td>
-<td width="62%" valign="middle">
-
-**IKRAM DAFFA** — seorang **Full-Stack Web Developer** dari Indonesia yang berfokus membangun aplikasi web modern, cepat, dan siap produksi dengan perpaduan desain antarmuka rapi dan arsitektur backend yang tangguh.
-
-Menekuni ekosistem **React 19**, **Next.js 15**, **Node.js**, sistem pembayaran **QRIS & PPOB**, serta database *cloud-ready* (**Neon PostgreSQL**, **Prisma**, & **Upstash Redis**) di infrastruktur **Vercel**.
-
-<br />
-
-<pre>
-DEVELOPER VITALS
---------------------------------------------
-FRONTEND &amp; UI      ███████████████████░   95%
-BACKEND &amp; API      ██████████████████░░   92%
-QRIS &amp; FINTECH     ███████████████████░   95%
-CLOUD &amp; DATABASE   ██████████████████░░   92%
-</pre>
-
-</td>
-</tr>
-</table>
-
-<br />
-
-<img src="./assets/aurora-scenery.svg?v=4" width="100%" alt="Animated Winter Aurora Night Scenery" />
-
-<img src="./assets/divider.svg?v=1" width="100%" alt="" />
-
-<img src="./assets/plate-arsenal.svg?v=1" width="100%" alt="02 Tech Arsenal" />
-
-<img src="./assets/tech-arsenal.svg?v=4" width="100%" alt="Tech Arsenal Cards" />
-
-<br /><br />
-
-<table width="100%">
-<tr>
-<td width="58%" valign="middle" align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css,nodejs,express,postgres,prisma,redis,sqlite,vercel,git,github,vscode&perline=9&theme=dark" alt="Tech Stack Icons" />
-
-</td>
-<td width="42%" valign="middle" align="center">
-
-<img src="https://img.shields.io/badge/REACT%2019-95%25-0ea5e9?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
-<img src="https://img.shields.io/badge/NEXT.JS%2015-94%25-020617?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
-<br />
-<img src="https://img.shields.io/badge/TYPESCRIPT-92%25-3b82f6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/NODE.JS-93%25-10b981?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<br />
-<img src="https://img.shields.io/badge/POSTGRESQL-92%25-06b6d4?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/VERCEL-96%25-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-
-</td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg?v=1" width="100%" alt="" />
-
-<img src="./assets/plate-projects.svg?v=1" width="100%" alt="03 Featured Projects" />
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### [KEBAB SIMPANG](https://github.com/ikram-daffa/kebab-simpang) — Online Ordering &amp; Admin
-
-<a href="https://kebab-simpang.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-kebab--simpang.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-<a href="https://github.com/ikram-daffa/kebab-simpang"><img src="https://img.shields.io/badge/Repo-Source%20Code-0ea5e9?style=flat-square&logo=github" alt="Repo" /></a>
-
-Aplikasi pemesanan kuliner **multi-page (12 halaman)** lengkap dengan keranjang belanja persisten, **QRIS kode unik 3 digit**, pelacakan pesanan *real-time* 4 tahap, dan panel Admin KPI serta ekspor laporan penjualan CSV.
-
-`Node.js` `Express 5` `Neon PostgreSQL` `SQLite` `QRIS`
-
-</td>
-<td width="50%" valign="top">
-
-### [WELDPRO](https://github.com/ikram-daffa/bengkellas) — Bengkel Las &amp; Fabrikasi
-
-<a href="https://bengkellas.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-bengkellas.vercel.app-06b6d4?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-<a href="https://github.com/ikram-daffa/bengkellas"><img src="https://img.shields.io/badge/Repo-Source%20Code-0ea5e9?style=flat-square&logo=github" alt="Repo" /></a>
-
-Website *company profile* dan katalog portofolio modern untuk jasa bengkel las listrik serta fabrikasi besi profesional dengan tampilan industrial gelap yang tegas, galeri proyek dinamis, dan integrasi kontak cepat.
-
-`HTML5` `Tailwind CSS` `JavaScript` `Responsive UI`
-
-</td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg?v=1" width="100%" alt="" />
-
-<img src="./assets/plate-stats.svg?v=1" width="100%" alt="04 Activity & Metrics" />
-
-<img src="https://readme-activity-graph.vercel.app/graph?username=ikram-daffa&bg_color=020617&color=38bdf8&title_color=6ee7b7&line=10b981&point=a78bfa&area=true&hide_border=true&custom_title=COMMIT+ACTIVITY+LAST+31+DAYS" width="100%" alt="Commit Activity Last 31 Days" />
-
-<br /><br />
-
-<table width="100%">
-<tr>
-<td width="56%" valign="top" align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=ikram-daffa&show_icons=true&rank_icon=github&custom_title=GITHUB+METRICS&bg_color=020617&title_color=6ee7b7&text_color=e2e8f0&icon_color=38bdf8&ring_color=10b981&border_color=1e293b" width="100%" alt="GitHub Metrics" />
-
-</td>
-<td width="44%" valign="top" align="center">
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ikram-daffa&layout=compact&langs_count=8&custom_title=TOP+LANGUAGES&bg_color=020617&title_color=6ee7b7&text_color=e2e8f0&border_color=1e293b" width="100%" alt="Top Languages" />
-
-</td>
-</tr>
-</table>
-
-<img src="./assets/snow-aurora.svg?v=5" width="100%" alt="Winter Night Snowfall & Aurora" />
-
-<img src="./assets/divider.svg?v=1" width="100%" alt="" />
-
-<img src="./assets/plate-connect.svg?v=1" width="100%" alt="05 Collaboration Link" />
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-
-**TERBUKA UNTUK KOLABORASI &amp; PROYEK.** Siap berdiskusi seputar pengembangan *Full-Stack Web Apps*, integrasi pembayaran **QRIS / PPOB**, *Admin Dashboard*, maupun perancangan antarmuka modern.
-
-<br />
-
-<a href="https://github.com/ikram-daffa"><img src="https://img.shields.io/badge/GITHUB-ikram--daffa-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" /></a>
-<a href="mailto:eldafdra@gmail.com"><img src="https://img.shields.io/badge/EMAIL-eldafdra%40gmail.com-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLAB-10b981?style=for-the-badge" alt="Open to Collab" />
-<img src="https://img.shields.io/badge/LOCATION-INDONESIA-06b6d4?style=for-the-badge" alt="Indonesia" />
-
-</td>
-<td width="36%" valign="middle" align="center">
-
-<img src="./assets/avatar-id.svg?v=1" width="96" alt="Ikram Daffa Logo" />
-
-</td>
-</tr>
-</table>
-
-<br />
-
-<img src="./assets/activity-wave.svg?v=4" width="100%" alt="Contribution Activity & Footer Wave" />
+<div align="center">
+  <img src="./assets/aurora-scenery.svg?v=2" alt="Animated Winter Aurora Night Scenery" width="100%" />
+  <br /><br />
+  <img src="./assets/activity-wave.svg?v=3" alt="Contribution Activity & Footer Wave" width="100%" />
+</div>
