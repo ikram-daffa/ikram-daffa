@@ -9,15 +9,7 @@
 <tr>
 <td width="62%" valign="middle" align="center">
 
-<br />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&multiline=true&width=480&height=110&lines=IKRAM+DAFFA;FULL-STACK+WEB+DEVELOPER;AURORA+WINTER+DARK+EDITION" alt="Typing intro: Ikram Daffa — Full-Stack Web Developer" />
-
-<br />
-
-<kbd>AURORA WINTER EDITION</kbd>
-
-<br /><br />
+<img src="./assets/intro-card.svg?v=1" width="100%" alt="Ikram Daffa — Full-Stack Web Developer" />
 
 </td>
 <td width="38%" valign="middle" align="center">
@@ -32,10 +24,6 @@
 
 <img src="https://img.shields.io/badge/SPECIALTY-QRIS%20%26%20PPOB-8b5cf6?style=for-the-badge&logo=stripe&logoColor=white" alt="Specialty QRIS & PPOB" />
 
-<br /><br />
-
-<img src="./assets/avatar-id.svg?v=1" width="64" alt="Ikram Daffa Monogram" />
-
 </td>
 </tr>
 </table>
@@ -46,17 +34,12 @@
 
 <table width="100%">
 <tr>
-<td width="44%" valign="top" align="center">
+<td width="38%" valign="middle" align="center">
 
-<img src="./assets/aurora-scenery.svg?v=3" width="100%" alt="Animated Winter Aurora Night Scenery" />
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/REGION-INDONESIA-0f172a?style=for-the-badge" alt="Region Indonesia" />
-<img src="https://img.shields.io/badge/MODE-DARK%20AURORA-06b6d4?style=for-the-badge" alt="Mode Dark Aurora" />
+<img src="./assets/profile-portrait.svg?v=1" width="100%" alt="Ikram Daffa Profile Card" />
 
 </td>
-<td width="56%" valign="top">
+<td width="62%" valign="middle">
 
 **IKRAM DAFFA** — seorang **Full-Stack Web Developer** dari Indonesia yang berfokus membangun aplikasi web modern, cepat, dan siap produksi dengan perpaduan desain antarmuka rapi dan arsitektur backend yang tangguh.
 
@@ -76,6 +59,10 @@ CLOUD &amp; DATABASE   ██████████████████░
 </td>
 </tr>
 </table>
+
+<br />
+
+<img src="./assets/aurora-scenery.svg?v=4" width="100%" alt="Animated Winter Aurora Night Scenery" />
 
 <img src="./assets/divider.svg?v=1" width="100%" alt="" />
 
