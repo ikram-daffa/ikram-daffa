@@ -9,14 +9,14 @@
 <tr>
 <td width="62%" valign="middle" align="center">
 
-<img src="./assets/intro-card.svg?v=1" width="100%" alt="Ikram Daffa — Full-Stack Web Developer" />
+<img src="./assets/intro-card.svg?v=2" width="100%" alt="Ikram Daffa — Full-Stack Web Developer" />
 
 </td>
 <td width="38%" valign="middle" align="center">
 
 <img src="https://komarev.com/ghpvc/?username=ikram-daffa&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile Views" />
 
-<br /><br />
+<br />
 
 <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20WEB-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Focus Full-Stack Web" />
 
